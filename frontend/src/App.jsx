@@ -10,6 +10,7 @@ function App() {
       <header>
         <h1>PDF AI Assistant</h1>
         <p>Discutez avec vos documents localement (100% Gratuit)</p>
+        <p>Test</p>
       </header>
       
       {!pdfUploaded ? (
